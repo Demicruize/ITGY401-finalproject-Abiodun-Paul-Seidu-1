@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demzy Zealot Store | Portable Speakers Built for the Outdoors</title>
+
+  <!-- External stylesheet: all visual styling lives here, not inline -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Google Fonts: display, body, and mono typefaces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <!-- This exact header block is repeated on every page so the nav stays consistent -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.jpg" alt="Demzy Zealot Store logo" class="logo-img"></a>
+
+      <!-- Hamburger button: only visible on small screens, toggled by JS -->
+      <div class="nav-group">
+        <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Portable Bluetooth Speakers</p>
+          <h1>Quality speakers,<br>affordable prices.</h1>
+          <p class="hero-sub">Demzy Zealot Store brings you genuine Zealot portable speakers — loud, durable, and priced for real people, right here in Lagos.</p>
+          <a href="products.html" class="btn btn-primary">Shop Speakers</a>
+        </div>
+
+        <!-- Hero image slider: fades between two photos automatically (see js/script.js) -->
+        <div class="hero-image" id="heroSlider">
+          <img src="images/first.jpg" alt="Zealot portable speaker" class="slide active">
+          <img src="images/second.jpg" alt="Zealot portable speaker" class="slide">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY DRIFT ============ -->
+    <section class="features">
+      <div class="container">
+        <h2>Why shop with us ?</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Genuine Zealot speakers</h3>
+            <p>Every unit we sell is authentic Zealot stock — IPX6 waterproof rated across the whole lineup.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Long battery life</h3>
+            <p>From all-day 8000mAh models to massive 48,000mAh party speakers — there's a battery size for every use case.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Prices that make sense</h3>
+            <p>No inflated markups. Quality sound starting at ₦40,800, with options all the way up to full party rigs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PRODUCTS TEASER ============ -->
+    <section class="featured">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Best Sellers</h2>
+          <a href="products.html" class="link-arrow">View all products &rarr;</a>
+        </div>
+
+        <div class="product-teaser-grid">
+          <article class="product-card">
+            <img src="images/s56.jpg" alt="Zealot S56 portable Bluetooth speaker" class="product-img">
+            <h3>Zealot S56</h3>
+            <p class="price">₦40,800</p>
+          </article>
+          <article class="product-card">
+            <img src="images/s67.jpg" alt="Zealot S67 portable Bluetooth speaker" class="product-img">
+            <h3>Zealot S67</h3>
+            <p class="price">₦50,500</p>
+          </article>
+          <article class="product-card">
+            <img src="images/ze01.jpg" alt="Zealot ZE01 portable Bluetooth speaker" class="product-img">
+            <h3>Zealot ZE01</h3>
+            <p class="price">₦130,000</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CALL TO ACTION ============ -->
+    <section class="cta">
+      <div class="container">
+        <h2>Got a question before you buy?</h2>
+        <p>Our team replies within a day. No pressure, just honest answers.</p>
+        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Demzy Zealot Store. All rights reserved.</p>
+      <p>Built by Abiodun Paul Seidu &mdash; ITGY 401 Final Project</p>
+    </div>
+  </footer>
+
+  <!-- External JS file: all interactivity lives here, not inline -->
+  <script src="js/script.js"></script>
+</body>
+</html>
